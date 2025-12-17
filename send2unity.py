@@ -32,9 +32,9 @@ def send_json_message(message_dict, host='127.0.0.1', port=5000):
 if __name__ == "__main__":
     # Your specific data format
     test_data = {
-        "No": 2,
-        "x": 0.5,
-        "y": -0.6
+        "No": 1,
+        "x": 0.25,
+        "y": -0.25
     }
 
     # Trigger the function
